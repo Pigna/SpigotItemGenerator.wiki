@@ -1,0 +1,35 @@
+= Config =
+All generators will be saved inside the Config.yml found in the plugin folder.
+== Name ==
+Items that spawn can have a custom name by adding 'name: thenewname' to the specific generator.
+Color codes are supported, just make sure to add quotes around the name.
+
+'''Example:'''
+<pre>
+ generators:
+   f1650ea7-1b36-44f4-8fc1-29fdb5ed1dfb:
+     block: SMOOTH_BRICK
+     item: DIAMOND_PICKAXE
+     time: 15.5
+     amount: 1
+     name: '&7test'
+     locations:[]
+</pre>
+== Lore ==
+Items that spawn can have custom lore by adding 'lore:' to the specific generator.
+Color codes are supported, just make sure to add quotes around the name.
+
+'''Example:'''
+<pre>
+generators:
+  f1650ea7-1b36-44f4-8fc1-29fdb5ed1dfb:
+    block: SMOOTH_BRICK
+    item: DIAMOND_PICKAXE
+    time: 15.5
+    amount: 1
+    lore:
+    - Lore1
+    - '&6Lore2'
+    - Lore3
+    locations:[]
+</pre>
