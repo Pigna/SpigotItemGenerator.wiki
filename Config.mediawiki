@@ -1,4 +1,3 @@
-= Config =
 All generators will be saved inside the Config.yml found in the plugin folder.
 == Name ==
 Items that spawn can have a custom name by adding 'name: thenewname' to the specific generator.
