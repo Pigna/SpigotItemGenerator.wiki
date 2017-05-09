@@ -1,0 +1,6 @@
+This is a Fork on the plugin created by MusicalCreeper01. This will fix alot of errors found by me and will add new features such as custom names/lore for items that spawn, permissions and much more.
+
+==Config==
+[[Config|How to Config]]
+==Permissions==
+[[Permissions|How to Permission]]
